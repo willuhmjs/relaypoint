@@ -84,7 +84,7 @@
 		"svelte-sonner": "^1.2.1",
 		"tsx": "^4.23.15",
 		"ua-parser-js": "^2.0.10",
-		"ws": "^8.22.0",
+		"ws": "^8.23.3",
 		"zod": "^4.6.7"
 	},
 	"allowScripts": {
